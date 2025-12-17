@@ -1,0 +1,16 @@
+Task & Exercise (1)
+Task 3
+
+
+primary key : 
+	-	Every table has one columns that will be primary key
+	-	Primary key cannot be NULL 
+	-	Primary key It should not  repeated.
+	-	Primary key is auto increment 
+
+
+Unique : 
+	-	Every table can has one or more columns that has unique constraint 
+	-	Unique can be NULL 
+	-	Unique It should not repeated.
+	-	Unique cannot be auto increment 

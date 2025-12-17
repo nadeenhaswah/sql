@@ -1,0 +1,28 @@
+CREATE TABLE students (
+    student_id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    email VARCHAR(100),
+    birth_date DATE
+) ;
+
+
+INSERT INTO students (name, email, birth_date)
+VALUES
+('Ahmad Ali', 'ahmad@gmail.com', '2001-05-12'),
+('Sara Omar', 'sara@gmail.com', '1999-11-20'),
+('Lina Hassan', 'lina@gmail.com', '2002-03-08');
+
+
+SELECT *
+FROM students
+WHERE birth_date > '2000-01-01'
+ORDER BY name ASC;
+
+
+UPDATE students
+SET email = 'ahmad_mashaqbah@gmail.com'
+WHERE student_id = 1;
+
+
+DELETE FROM students
+WHERE student_id = 2;

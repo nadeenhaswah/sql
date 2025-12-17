@@ -1,0 +1,11 @@
+Task 2 : 
+
+
+School : 
+	-	Store students information (id , name , age , gpa, …)
+	-	Store teachers information (id , name , class_id , subject_id)
+	-	Store Subjects information (id , subject_name , teacher_id , student_id , time)
+	-	Store class information ( id , number_of_students) 
+
+	A school uses a database to store and manage students’ information such as ID, name, age, and GPA. It also stores teachers’
+	data including their assigned subjects and classes.

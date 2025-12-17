@@ -1,0 +1,12 @@
+
+Task 1:
+
+Data : row fact that have no meaning  and are not organized 
+
+Information : Processed , structured and organized data that has meaning .
+
+Database : An organized collection of related data stored electronically for easy access, management, and update.
+
+DBMS : A software system that allows users to create, store, manage, and manipulate databases.
+
+RDBMS : type of software system that organizes data in tables (row and columns) and uses relationships between tables . 
